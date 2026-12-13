@@ -2,7 +2,6 @@
 layout: about
 title: about
 permalink: /
-subtitle: Stony Brook University
 
 profile:
   align: right
@@ -26,4 +25,4 @@ latest_posts:
   limit: 3
 ---
 
-I am a first-year PhD student in Linguistics at Stony Brook. I am interested in language acquisition, computational linguistics, and learnability.
+Hello! I'm a first-year PhD student in the Department of Linguistics at Stony Brook University. I'm primarily interested in language acquisition, computational linguistics, and learnability.
