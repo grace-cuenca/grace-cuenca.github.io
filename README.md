@@ -13,6 +13,6 @@ Personal website, built with the [al-folio](https://github.com/alshedivat/al-fol
 | News                 | Add files to `_news/` and set `announcements: enabled: true` in `_pages/about.md` |
 | Name, icon, settings | `_config.yml`                                                                     |
 
-To preview locally: `bundle install`, then `bundle exec jekyll serve` (Ruby 3.3.5).
+To preview locally: `bundle install`, then `bundle exec jekyll serve` (Ruby 3.3).
 
 The previous hand-built site is on the `old-site` branch.
