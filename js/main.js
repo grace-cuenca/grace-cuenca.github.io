@@ -1,24 +1,2 @@
-// Mobile nav toggle
-const navToggle = document.getElementById('navToggle');
-const siteNav = document.getElementById('siteNav');
-
-if (navToggle && siteNav) {
-  navToggle.addEventListener('click', () => {
-    const isOpen = siteNav.classList.toggle('open');
-    navToggle.setAttribute('aria-expanded', String(isOpen));
-  });
-
-  // Close the mobile menu after tapping a link
-  siteNav.querySelectorAll('a').forEach((link) => {
-    link.addEventListener('click', () => {
-      siteNav.classList.remove('open');
-      navToggle.setAttribute('aria-expanded', 'false');
-    });
-  });
-}
-
 // Auto-update the footer year
-const yearEl = document.getElementById('year');
-if (yearEl) {
-  yearEl.textContent = new Date().getFullYear();
-}
+document.getElementById('year').textContent = new Date().getFullYear();
